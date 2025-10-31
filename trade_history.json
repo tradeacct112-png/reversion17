@@ -1,0 +1,30 @@
+[
+  {
+    "trade_id": "BENF_20251030_180748_1",
+    "symbol": "BENF",
+    "entry_time": "2025-10-30T18:07:48.939211",
+    "entry_price": 1.01,
+    "entry_signal": "Buy signal triggered",
+    "exit_time": null,
+    "exit_price": null,
+    "exit_signal": null,
+    "profit_loss_pct": null,
+    "profit_loss_dollar": null,
+    "shares": 1.0,
+    "status": "OPEN"
+  },
+  {
+    "trade_id": "NLSP_20251030_180814_2",
+    "symbol": "NLSP",
+    "entry_time": "2025-10-30T18:08:14.147189",
+    "entry_price": 1.28,
+    "entry_signal": "Buy signal triggered",
+    "exit_time": null,
+    "exit_price": null,
+    "exit_signal": null,
+    "profit_loss_pct": null,
+    "profit_loss_dollar": null,
+    "shares": 1.0,
+    "status": "OPEN"
+  }
+]
